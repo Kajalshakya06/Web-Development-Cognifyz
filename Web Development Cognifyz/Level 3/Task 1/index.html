@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cognifyz Premium Web Development</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Cognifyz</h2>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="toggle-mode" onclick="toggleMode()">🌙</div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Transforming Ideas Into Digital Reality</h1>
+    <p>Premium Internship Project – Web Development by Kajal Shakya</p>
+    <button onclick="showMessage()">Explore Now</button>
+</section>
+
+<section id="services" class="services">
+    <h2>Our Expertise</h2>
+
+    <div class="container">
+        <div class="service-box">
+
+            <div class="card reveal">
+                <img src="images/frontend.jpg" alt="Frontend">
+                <h3>Frontend Excellence</h3>
+                <p>Responsive and interactive UI with modern design standards.</p>
+            </div>
+
+            <div class="card reveal">
+                <img src="images/backend.jpg" alt="Backend">
+                <h3>Backend Systems</h3>
+                <p>Secure APIs and database integrations with scalability.</p>
+            </div>
+
+            <div class="card reveal">
+                <img src="images/fullstack.jpg" alt="Full Stack">
+                <h3>Full Stack Projects</h3>
+                <p>Complete solutions from UI to deployment and optimization.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Get In Touch</h2>
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Enter your name">
+        <input type="email" id="email" placeholder="Enter your email">
+        <button type="submit">Submit</button>
+    </form>
+    <p id="formMessage"></p>
+</section>
+
+<footer>
+    <p>© 2026 Cognifyz Technologies | Internship Submission</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
